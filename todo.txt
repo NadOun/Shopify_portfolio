@@ -1,0 +1,5 @@
+Run it
+
+npm run dev      # http://localhost:3000
+npm run build && npm run start
+Two things to personalize: swap the "NO" portrait placeholder in components/sections/Hero.tsx for a real photo, and update siteUrl (currently nadoun.dev) in app/layout.tsx, app/robots.ts, app/sitemap.ts once you have a domain. The project/app names and testimonials are realistic placeholders ready for your actual case studies.
